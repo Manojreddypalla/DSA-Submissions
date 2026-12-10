@@ -3,6 +3,10 @@
 > A personal archive of my problem-solving journey across multiple coding platforms.  
 > Syncing solutions, revisiting patterns, improving intuition, and building strong problem-solving skills over time.
 
+For revision, open [DSA Notes](DSA%20Notes) as an Obsidian vault and begin with
+[Start Here](DSA%20Notes/Start%20Here.md). See the [exporter guide](tools/README.md)
+for refreshing the notes after adding submissions.
+
 ---
 
 ## Platforms
