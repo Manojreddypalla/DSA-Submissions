@@ -3,9 +3,8 @@
 > A personal archive of my problem-solving journey across multiple coding platforms.  
 > Syncing solutions, revisiting patterns, improving intuition, and building strong problem-solving skills over time.
 
-For revision, open [DSA Notes](DSA%20Notes) as an Obsidian vault and begin with
-[Start Here](DSA%20Notes/Start%20Here.md). See the [exporter guide](tools/README.md)
-for refreshing the notes after adding submissions.
+For revision, open the [Study Index](DSA%20Notes/Study%20Index.md) in **DSA Notes**.
+The notes mirror the submission folders and include the full code for each attempt.
 
 ---
 
